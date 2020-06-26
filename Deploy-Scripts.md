@@ -11,3 +11,8 @@ In order to understand what the SQL statements do, I recommend going through the
 - REPLACE: https://docs.microsoft.com/en-us/sql/t-sql/functions/replace-transact-sql?view=sql-server-ver15
 
 ### Heroku script
+This script allows you to deploy your express app to the web using Heroku. This script works on Linux and macOS but doesn't on Windows. To write this script, I have used the resource: https://www.freecodecamp.org/news/how-to-deploy-your-site-using-express-and-heroku/. To execute this script, you will need to have: 
+-Node and npm installed on your local machine (read how to do this here: https://nodejs.org/en/download/)
+-Git installed (read how to do this here: https://www.atlassian.com/git/tutorials/install-git)
+-The Heroku CLI installed (read how to do this here: https://devcenter.heroku.com/articles/heroku-cli#download-and-install)
+So first setup all these tools before executing the script. 
