@@ -9,3 +9,5 @@ In order to understand what the SQL statements do, I recommend going through the
 - OPTIONS: https://docs.microsoft.com/en-us/sql/t-sql/queries/option-clause-transact-sql?view=sql-server-ver15
 - UPDATE: https://docs.microsoft.com/en-us/sql/t-sql/queries/update-transact-sql?view=sql-server-ver15
 - REPLACE: https://docs.microsoft.com/en-us/sql/t-sql/functions/replace-transact-sql?view=sql-server-ver15
+
+### Heroku script
