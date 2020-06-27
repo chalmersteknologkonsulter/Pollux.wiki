@@ -21,7 +21,7 @@ To execute this script, you will need to have:
 You also need to have a free Heroku account.
 Once, the setup of these tools done, you input the name of your project directory name and your GitHub repository as variables. You will log into your Heroku account via the command line. Once logged in, you will choose the name of your new Heroku project and then create it. 
 
-**Naming your project: **
+**Naming your project:**
 - Heroku will generate a random name for your project if you don't specify one in the command.
 - The name will form part of the URL you can use to access your project, so choose the one you like.
 - This also means that you need to choose a unique project name that no one else has used.
