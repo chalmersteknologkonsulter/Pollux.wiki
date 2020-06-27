@@ -1,4 +1,4 @@
-### Alter WP Database
+## Alter WP Database
 
 We start by securing a wp site through replacement of all http:// to https://
 We also enable switching of wp domain eg site1.ctk.se to site2.ctk.se.
@@ -10,7 +10,7 @@ In order to understand what the SQL statements do, I recommend going through the
 - UPDATE: https://docs.microsoft.com/en-us/sql/t-sql/queries/update-transact-sql?view=sql-server-ver15
 - REPLACE: https://docs.microsoft.com/en-us/sql/t-sql/functions/replace-transact-sql?view=sql-server-ver15
 
-### Heroku script
+## Heroku Script
 This script allows you to deploy your express app to the web using Heroku. This script works on Linux and macOS but doesn't on Windows. To write this script, I have used the resource: https://www.freecodecamp.org/news/how-to-deploy-your-site-using-express-and-heroku/.
 
 To execute this script, you will need to have: 
