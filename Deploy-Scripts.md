@@ -1,4 +1,4 @@
-## Alter WP Database
+## Alter WP Database Script
 
 We start by securing a wp site through replacement of all http:// to https://
 We also enable switching of wp domain eg site1.ctk.se to site2.ctk.se.
