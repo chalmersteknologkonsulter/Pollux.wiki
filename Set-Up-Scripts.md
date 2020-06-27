@@ -1,10 +1,10 @@
-### Docker MySql script
+## Docker MySql script
 
 This script pulls from the DockerHub a MySql docker container with the newest version of MySql. If you want to have other versions, you can simply go to the code and change "Latest" to the version you want on line 11. You input the container name and mysql root password as variables then pull and run the container, then finally expose the mysql server on port 3306.
 
 **Resources:** https://hub.docker.com/_/mysql/
 
-### Express installation script
+## Express installation script
 This script allows you to build an express app. This script works for all 3 operating systems: Windows, macOS, and Linux. 
 To write this script, we use: https://expressjs.com/en/starter/generator.html that allows you to quickly create an application skeleton by using the application generator tool, express-generator. If what you see in the link doesn't correspond anymore to the script, you must update the script with the corresponding changes. 
 
