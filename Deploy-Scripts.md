@@ -38,4 +38,4 @@ Now you can open the browser and visit your-project-name.herokuapp.com. Your app
 ## PM2
 This scripts installs PM2 and runs the start up file of your app. For further commands, check https://pm2.keymetrics.io/docs/usage/quick-start/.
 
-
+**Resource:** https://pm2.keymetrics.io/docs/usage/pm2-doc-single-page/
