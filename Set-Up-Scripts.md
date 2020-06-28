@@ -15,7 +15,7 @@ Finally, you expose the express app on port 3000 and you can access it by loadin
 ## Create React App Template Script
 This script installs Node.js and npm for you with ease, regardless of your operating system (Windows, Mac or Debian based Linux). It then creates a React application template.
 
-This script was written using the [Official React Documentation](https://reactjs.org/docs/create-a-new-react-app.html) if it ceases to work, please refer to that documentation for updates.
+This script was written using the [official React Documentation](https://reactjs.org/docs/create-a-new-react-app.html) if it ceases to work, please refer to that documentation for updates.
 
 If you are running Windows, you may occasionally have to run the script three times in order for it to be successful, this is due to Windows failing to reload environmental variables. (Please feel free to improve this, if you know of a way to do so.)
 
