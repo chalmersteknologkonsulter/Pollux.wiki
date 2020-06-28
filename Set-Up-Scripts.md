@@ -11,3 +11,10 @@ To write this script, we use: https://expressjs.com/en/starter/generator.html th
 It uses npm, on line 18 you can choose to install npm if you don't have it. You install the application generator as a global npm package and then launch it. Once npm installed, you can install the application generator as a global npm package. You input the app name as a variable "app_name" on line 36 then you create an Express app named "app_name". The app will be created in a folder named "app_name" in the current working directory and the view engine will be set to Pug. 
 You can see the directory structure of the generated app in the above link. When in the "app_name" folder, you install the dependencies, you might get some vulnerabilities so you can choose to fix them on line 52. 
 Finally, you expose the express app on port 3000 and you can access it by loading http://localhost:3000/ in your browser.
+
+## Create React App Template Script
+This script installs Node.js and npm for you with ease, regardless of your operating system (Windows, Mac or Debian based Linux). It then creates a React application template.
+
+This script was written using the [Official React Documentation](https://reactjs.org/docs/create-a-new-react-app.html) if it ceases to work, please refer to that documentation for updates.
+
+If you are running Windows, you may occasionally have to run the script three times in order for it to be successful, this is due to Windows failing to reload environmental variables. (Please feel free to improve this, if you know of a way to do so.)
