@@ -22,6 +22,6 @@ If you are running Windows, you may occasionally have to run the script three ti
 After running the script, you can change to the new project directory, and then use ```npm start``` to run the application.
 
 ## React Native installation
-The script sets up a React Native app for Windows, Linux or Mac and installs all the necessary components. On Windows and Linux, React Native can be used to develop only for Android but with Mac, you also have the option to develop for iOS. Also the script automatically starts the app after the installation process is done.
+The script sets up a React Native app for Windows, Linux or Mac and installs all the necessary components. On Windows and Linux, React Native can be used to develop only for Android but with Mac, you also have the option to develop for iOS. Also the script automatically starts the app after the installation process is done. If the scripts stops working or you want to customize, refer to the documentation page below.
 
 **Resource:** https://reactnative.dev/docs/0.5/getting-started
