@@ -36,6 +36,6 @@ The line to look for is: Verifying deploy... done. This shows that your build wa
 Now you can open the browser and visit your-project-name.herokuapp.com. Your app will be hosted on the web for all to visit!
 
 ## PM2
-This scripts installs PM2 and runs the start up file of your app. For further commands, check https://pm2.keymetrics.io/docs/usage/quick-start/.
+This scripts installs PM2 and runs the start up file of your app. For further commands, check https://pm2.keymetrics.io/docs/usage/quick-start/. To run the script correctly, please specify the whole path to the start up file.
 
 **Resource:** https://pm2.keymetrics.io/docs/usage/pm2-doc-single-page/
