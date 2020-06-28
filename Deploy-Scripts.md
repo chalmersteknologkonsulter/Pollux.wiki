@@ -35,8 +35,7 @@ Now, it is time for deploying. You create a Procfile that will tell Heroku how t
 The line to look for is: Verifying deploy... done. This shows that your build was successful.
 Now you can open the browser and visit your-project-name.herokuapp.com. Your app will be hosted on the web for all to visit!
 
-
-
-
+## PM2
+This scripts installs PM2 and runs the start up file of your app. For further commands, check https://pm2.keymetrics.io/docs/usage/quick-start/.
 
 
