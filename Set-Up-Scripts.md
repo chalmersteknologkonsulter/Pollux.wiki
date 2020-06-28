@@ -18,3 +18,5 @@ This script installs Node.js and npm for you with ease, regardless of your opera
 This script was written using the [Official React Documentation](https://reactjs.org/docs/create-a-new-react-app.html) if it ceases to work, please refer to that documentation for updates.
 
 If you are running Windows, you may occasionally have to run the script three times in order for it to be successful, this is due to Windows failing to reload environmental variables. (Please feel free to improve this, if you know of a way to do so.)
+
+After running the script, you can change to the new project directory, and then use ```npm start``` to run the application.
